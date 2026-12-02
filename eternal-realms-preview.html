@@ -47,7 +47,7 @@ button[id$="Toggle"]:hover:not(:disabled){filter:brightness(1.15);transform:tran
 .game-page{grid-column:2;min-width:0}
 .footer{margin-top:2px}
 .mobile-nav,.mobile-sheet,.mobile-shade{display:none}
-@media(max-width:760px){
+@media(max-width:880px){
  .wrap{display:block;max-width:680px;padding:10px 10px calc(92px + env(safe-area-inset-bottom))}
  .page-picker{display:none}
  .top{align-items:center;margin-bottom:10px}
@@ -72,7 +72,29 @@ button[id$="Toggle"]:hover:not(:disabled){filter:brightness(1.15);transform:tran
  .skill-scene{height:145px}
  .footer{padding-bottom:8px}
 }
-@media(min-width:761px) and (max-width:980px){.wrap{grid-template-columns:185px minmax(0,1fr);column-gap:12px;padding:12px}.page-picker{padding:11px}.nav-link{font-size:13px;padding:8px 9px}}
+@media(min-width:881px) and (max-width:980px){.wrap{grid-template-columns:185px minmax(0,1fr);column-gap:12px;padding:12px}.page-picker{padding:11px}.nav-link{font-size:13px;padding:8px 9px}}
+</style><style>
+:root{--bg:#0d1219;--panel:#19222d;--panel2:#222e3b;--line:#39495b;--ink:#e9edf3;--muted:#a1afbf;--gold:#d9bd7c;--green:#72bd9b;--red:#d97982;--blue:#84add3}
+body{background:linear-gradient(155deg,#172331 0%,#101720 48%,#0b1017 100%);color:var(--ink)}
+.hero,.card{background:linear-gradient(145deg,#1b2632,#151d27 75%);border-color:#354657}
+.game-page .card{background:linear-gradient(145deg,#202b37,#18212b 70%);border-color:#394b5e}
+.page-picker{background:linear-gradient(160deg,#202b38,#17212c);border-color:#3c4f62}
+.nav-mark{background:#2c3d50;color:#a9c5df}
+.nav-link{color:#d2dbe5}
+.nav-link:hover:not(:disabled){background:#d6e6f20d;border-color:#687c901f}
+.nav-link.is-active{background:linear-gradient(90deg,#344e67,#263747);border-color:#607990;color:#f0f3f7;box-shadow:inset 3px 0 #9bbcdc}
+button,select{color:#e9edf3}
+button{background:linear-gradient(180deg,#3a4b5d,#2b3948);border-color:#52677b}
+select{background:#202b37;border-color:#405469}
+.page-picker select,.game-page select{background:#202b37;border-color:#405469}
+.mobile-nav{background:#111a25f7;border-top-color:#3c4f63}
+.mobile-nav button{color:#c2cfdd}
+.mobile-nav .nav-icon{color:#a9c5df}
+.mobile-sheet{background:linear-gradient(155deg,#222f3d,#161f29);border-color:#4a5e72}
+.mobile-links .nav-link{background:#202c39;border-color:#405469;color:#d5e0ea}
+.mobile-links .nav-link.is-active{background:linear-gradient(90deg,#344e67,#263747);border-color:#607990}
+.sheet-heading b{color:#dfc98f}
+@media(max-width:880px){.mobile-nav{background:#111a25f7;border-top-color:#3c4f63}.mobile-sheet{background:linear-gradient(155deg,#222f3d,#161f29)}}
 </style></head><body><div class="wrap">
 <header class="top"><div><div class="brand">⚔ ETERNAL REALMS</div><div class="sub">A tiny world with a long road ahead.</div></div><div class="pill" id="saveStatus">Local save · autosaving</div></header>
 <section class="hero"><div class="scene"><div><div class="sub" id="zoneLabel">GREENFIELD MEADOWS</div><b>The frontier awaits</b></div><div class="pixel" id="sceneEmoji">🌲 🏡 🌲</div></div><div class="herofoot row"><div><b id="heroName">Wanderer</b> <span class="pill" id="levelPill">Level 1</span><div class="sub" id="classLine">Woodcutter · your first path</div></div><div><span class="sub">Gold</span> <b id="gold">0</b> ✦</div></div></section>
